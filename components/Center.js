@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 
 import { ChevronDownIcon } from "@heroicons/react/outline";
 import { signOut, useSession } from "next-auth/react";
-import { shuffle } from "loadsh";
+import { shuffle } from "lodash";
 
 import { useRecoilValue, useRecoilState } from "recoil";
 import { playlistIdState, playlistState } from "../atoms/playlistAtom";

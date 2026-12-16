@@ -3,8 +3,8 @@ import { signIn, useSession } from "next-auth/react";
 import spotifyApi from "../lib/spotify";
 
 // const spotifyApi = new SpotifyWebApi({
-//   clientId: process.env.NEXT_PUBLIC_CLIENT_ID,
-//   clientSecret: process.env.NEXT_PUBLIC_CLIENT_SECRET,
+//   clientId: process.env.SPOTIFY_CLIENT_ID,
+//   clientSecret: process.env.SPOTIFY_CLIENT_SECRET,
 // });
 
 const useSpotify = () => {

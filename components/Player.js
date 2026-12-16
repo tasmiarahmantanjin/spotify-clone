@@ -1,4 +1,4 @@
-import { debounce } from "loadsh";
+import { debounce } from "lodash";
 import {
   FastForwardIcon,
   PauseIcon,
